@@ -85,22 +85,6 @@ Creating responsive layouts with flexbox and grid
 
 Structuring frontend projects for maintainability
 
-🔮 Future Enhancements
-
-🛒 Add shopping cart functionality
-
-❤️ Wishlist feature
-
-🔍 Search and sort products
-
-🔐 User authentication
-
-🧾 Order summary and checkout flow
-
-🌐 Backend integration (Node.js + API)
-
-🤝 Contributing
-
 Contributions are welcome!
 Feel free to fork the repository, improve the UI, or add new features.
 
